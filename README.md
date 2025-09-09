@@ -1,1 +1,1 @@
-This is the decriotion of my repo
+Objective: Practice branching, merging, and conflict resolution.
